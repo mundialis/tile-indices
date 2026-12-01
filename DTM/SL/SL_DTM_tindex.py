@@ -21,6 +21,8 @@ import pathlib
 BASE_URL = "https://www.shop.lvgl.saarland.de"
 DSM_URL = "/cloud/public.php/dav/files/NK8ndP55qAqGEZD/OD_DGM1_2025_tif_LK/"
 URL = f"{BASE_URL}{DSM_URL}"
+# Token needed for WebDAV Nextcloud request. It is set and does not need to be
+# changed/added manually.
 TOKEN = "NK8ndP55qAqGEZD"
 
 EPSG_CODE = 25832
